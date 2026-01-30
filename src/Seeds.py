@@ -1,0 +1,2 @@
+TRAIN_SEED = 0
+EVAL_SEED = 1
